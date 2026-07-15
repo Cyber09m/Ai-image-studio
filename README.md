@@ -1,16 +1,21 @@
-# Mirai
+# AI Image Studio
 
-A simple Streamlit app that lets users submit a name and a message, then displays a friendly transmission success message with an estimated token count.
+A simple Streamlit app that turns text prompts into AI-generated images using Pollinations.
+
+## Features
+
+- Enter any prompt or use a surprise prompt
+- Choose an art style
+- Enable a magic enhancement pass
+- Download the generated image
 
 ## Run locally
 
 ```bash
-pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Features
+## Demo video
 
-- Clean input form for name and message
-- Validation for missing values
-- Friendly success and informational feedback
+A short working demo is included in the repository at [videos/demo.mp4](videos/demo.mp4).
